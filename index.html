@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="초등학생을 위한 재미있는 이야기 읽기 - 토끼와 거북이, 흥부와 놀부">
+    <title>📚 이야기 나라 - 재미있는 옛날이야기</title>
+    <link href="https://fonts.googleapis.com/css2?family=Jua&family=Noto+Sans+KR:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ===== 네비게이션 ===== -->
+    <nav id="main-nav">
+        <div class="nav-inner">
+            <a href="#" class="logo" onclick="showPage('home')">📚 이야기 나라</a>
+            <div class="nav-links">
+                <a href="#" id="nav-home" class="nav-link active" onclick="showPage('home')">🏠 홈</a>
+                <a href="#" id="nav-rabbit" class="nav-link" onclick="showPage('rabbit')">🐢 토끼와 거북이</a>
+                <a href="#" id="nav-heungbu" class="nav-link" onclick="showPage('heungbu')">🐦 흥부와 놀부</a>
+                <a href="#" id="nav-quiz" class="nav-link" onclick="showPage('quiz')">🤖 퀴즈 챗봇</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===== 홈 페이지 ===== -->
+    <section id="page-home" class="page active">
+        <div class="hero">
+            <div class="hero-particles" id="particles"></div>
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="title-emoji">📖</span>
+                    <span>이야기 나라에<br>오신 것을 환영해요!</span>
+                </h1>
+                <p class="hero-subtitle">재미있는 옛날이야기를 읽고, 그래프로 보고, 퀴즈도 풀어봐요!</p>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="story-cards">
+                <div class="story-card card-rabbit" onclick="showPage('rabbit')">
+                    <div class="card-icon">🐢🐇</div>
+                    <h2>토끼와 거북이</h2>
+                    <p>느리지만 꾸준한 거북이와 빠르지만 게으른 토끼의 이야기</p>
+                    <div class="card-tag">이솝우화</div>
+                    <button class="card-btn">읽으러 가기 →</button>
+                </div>
+                <div class="story-card card-heungbu" onclick="showPage('heungbu')">
+                    <div class="card-icon">🐦💰</div>
+                    <h2>흥부와 놀부</h2>
+                    <p>착한 흥부와 욕심 많은 놀부의 이야기</p>
+                    <div class="card-tag">한국 전래동화</div>
+                    <button class="card-btn">읽으러 가기 →</button>
+                </div>
+                <div class="story-card card-quiz" onclick="showPage('quiz')">
+                    <div class="card-icon">🤖💬</div>
+                    <h2>퀴즈 챗봇</h2>
+                    <p>이야기를 읽고 나서 퀴즈를 풀어봐요!</p>
+                    <div class="card-tag">복습하기</div>
+                    <button class="card-btn">퀴즈 풀기 →</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== 토끼와 거북이 페이지 ===== -->
+    <section id="page-rabbit" class="page">
+        <div class="story-hero story-hero-rabbit">
+            <h1>🐢 토끼와 거북이 🐇</h1>
+            <p>- 이솝우화 -</p>
+        </div>
+        <div class="container story-layout">
+            <!-- 왼쪽: 이야기 -->
+            <div class="story-text-panel">
+                <div class="story-chapter" id="rabbit-ch1">
+                    <div class="chapter-badge">장면 1</div>
+                    <h2>토끼의 자랑</h2>
+                    <div class="story-content">
+                        <p>옛날 옛적에, 숲 속에 <strong>빠르기로 유명한 토끼</strong>가 살았어요. 토끼는 항상 자신이 가장 빠르다고 자랑했지요.</p>
+                        <p>"나보다 빠른 동물은 이 숲에 없어! 하하하!" 토끼는 매일 다른 동물들 앞에서 뽐냈어요.</p>
+                        <p>그때 <strong>느림보 거북이</strong>가 천천히 다가왔어요.</p>
+                        <p>"토끼야, 나랑 <strong>달리기 시합</strong>을 하지 않을래?"</p>
+                        <p>토끼는 배꼽이 빠지게 웃었어요. "뭐?! 네가?! 하하, 좋아! 해보자!"</p>
+                    </div>
+                </div>
+                <div class="story-chapter" id="rabbit-ch2">
+                    <div class="chapter-badge">장면 2</div>
+                    <h2>달리기 시합 시작!</h2>
+                    <div class="story-content">
+                        <p>"하나, 둘, 셋, 출발!" 숲 속 동물들이 모두 모여 시합을 지켜봤어요.</p>
+                        <p>토끼는 <strong>쏜살같이 달려나갔어요</strong>. 바람처럼 빠르게!</p>
+                        <p>거북이는 <strong>한 발, 한 발 천천히</strong> 걸어갔어요.</p>
+                        <p>금방 한참 앞서간 토끼가 뒤를 돌아보니, 거북이는 점처럼 작게 보였어요.</p>
+                        <p>"저 느림보가 언제 오려고! 나무 아래서 좀 쉬었다 가야겠다."</p>
+                    </div>
+                </div>
+                <div class="story-chapter" id="rabbit-ch3">
+                    <div class="chapter-badge">장면 3</div>
+                    <h2>토끼의 낮잠</h2>
+                    <div class="story-content">
+                        <p>토끼는 시원한 나무 그늘 아래 누웠어요.</p>
+                        <p>"조금만... 쉬었다가..." 스르르... 토끼는 <strong>깊은 잠에 빠졌어요</strong>. 💤</p>
+                        <p>그 동안 거북이는 <strong>쉬지 않고 꾸준히</strong> 걸었어요.</p>
+                        <p>"힘들어도... 포기하지 않을 거야!" 거북이는 땀을 흘리며 한 걸음 한 걸음 나아갔어요.</p>
+                    </div>
+                </div>
+                <div class="story-chapter" id="rabbit-ch4">
+                    <div class="chapter-badge">장면 4</div>
+                    <h2>거북이의 승리! 🏆</h2>
+                    <div class="story-content">
+                        <p>"만세! 거북이가 이겼다!" 결승점에서 동물들이 환호했어요.</p>
+                        <p>토끼가 깜짝 놀라 잠에서 깨어났을 때, 거북이는 이미 <strong>결승점을 지나고 있었어요!</strong></p>
+                        <p>"아... 안 돼!" 토끼는 부랴부랴 뛰었지만 이미 늦었어요.</p>
+                        <p>토끼는 고개를 숙였어요. "거북아, 미안해. 네가 정말 대단하구나."</p>
+                        <p class="story-moral">💡 <strong>교훈:</strong> 꾸준히 노력하면 결국 이길 수 있어요! 자만하지 말고 끝까지 최선을 다해요!</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 오른쪽: 시각 그래프 -->
+            <div class="graph-panel">
+                <div class="graph-card">
+                    <h3>📊 달리기 위치 그래프</h3>
+                    <p class="graph-desc">시간에 따라 토끼와 거북이가 어디에 있는지 봐요!</p>
+                    <canvas id="raceChart" width="400" height="300"></canvas>
+                </div>
+                <div class="graph-card">
+                    <h3>📈 속도 비교</h3>
+                    <p class="graph-desc">각 장면에서의 속도를 비교해 봐요!</p>
+                    <canvas id="speedChart" width="400" height="250"></canvas>
+                </div>
+                <div class="graph-card">
+                    <h3>⭐ 성격 분석</h3>
+                    <p class="graph-desc">토끼와 거북이의 성격을 비교해 봐요!</p>
+                    <canvas id="traitChart" width="400" height="250"></canvas>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== 흥부와 놀부 페이지 ===== -->
+    <section id="page-heungbu" class="page">
+        <div class="story-hero story-hero-heungbu">
+            <h1>🐦 흥부와 놀부 💰</h1>
+            <p>- 한국 전래동화 -</p>
+        </div>
+        <div class="container story-layout">
+            <!-- 왼쪽: 이야기 -->
+            <div class="story-text-panel">
+                <div class="story-chapter" id="heungbu-ch1">
+                    <div class="chapter-badge">장면 1</div>
+                    <h2>가난한 흥부네</h2>
+                    <div class="story-content">
+                        <p>옛날에 <strong>흥부</strong>와 <strong>놀부</strong> 형제가 살았어요.</p>
+                        <p>형 놀부는 부자였지만 <strong>욕심이 많고 마음씨가 나빴어요</strong>. 아버지의 재산을 혼자 다 가져갔지요.</p>
+                        <p>동생 흥부는 착하고 마음씨가 고왔지만, <strong>너무너무 가난했어요</strong>.</p>
+                        <p>"아이고, 아이들이 배가 고파서 울고 있어..." 흥부는 가족을 먹여살리기 힘들었어요.</p>
+                        <p>흥부가 형 놀부에게 도움을 청했지만, 놀부는 <strong>밥주걱으로 흥부의 볼을 때리며 쫓아냈어요</strong>.</p>
+                    </div>
+                </div>
+                <div class="story-chapter" id="heungbu-ch2">
+                    <div class="chapter-badge">장면 2</div>
+                    <h2>제비를 살려준 흥부</h2>
+                    <div class="story-content">
+                        <p>어느 봄날, 흥부네 처마 밑에 <strong>제비 한 마리</strong>가 둥지를 틀었어요. 🐦</p>
+                        <p>그런데 아기 제비가 둥지에서 떨어져 <strong>다리가 부러지고 말았어요!</strong></p>
+                        <p>"아이고, 불쌍한 제비!" 흥부는 제비의 다리를 정성껏 감싸주었어요.</p>
+                        <p>제비는 건강하게 나아서 가을이 되자 <strong>남쪽 나라로 날아갔어요</strong>.</p>
+                        <p>그리고 이듬해 봄, 제비가 돌아왔어요! 입에 <strong>박씨 한 알</strong>을 물고요! 🌱</p>
+                    </div>
+                </div>
+                <div class="story-chapter" id="heungbu-ch3">
+                    <div class="chapter-badge">장면 3</div>
+                    <h2>흥부의 박에서 보물이!</h2>
+                    <div class="story-content">
+                        <p>흥부가 박씨를 심으니 커다란 박이 <strong>주렁주렁</strong> 열렸어요! 🎃</p>
+                        <p>"여보, 이 박을 타 봅시다!" 흥부 부부가 톱으로 박을 탔어요.</p>
+                        <p><strong>쏟아져 나온 것은?!</strong></p>
+                        <p>✨ 금은보화! 💎 비단! 🏠 집을 지어주는 목수들!</p>
+                        <p>흥부네는 하루아침에 <strong>부자가 되었어요!</strong> 흥부는 기뻐서 춤을 췄답니다.</p>
+                    </div>
+                </div>
+                <div class="story-chapter" id="heungbu-ch4">
+                    <div class="chapter-badge">장면 4</div>
+                    <h2>욕심꾸러기 놀부의 벌</h2>
+                    <div class="story-content">
+                        <p>이 소식을 들은 놀부는 <strong>눈이 뒤집혔어요!</strong></p>
+                        <p>"나도 제비 다리를 고쳐주면 되겠군!" 놀부는 멀쩡한 제비의 다리를 <strong>일부러 부러뜨리고</strong> 다시 고쳐줬어요.</p>
+                        <p>이듬해 봄, 제비가 박씨를 물어다 주었어요. 놀부는 신이 나서 박을 탔어요!</p>
+                        <p>그런데... 박에서 나온 것은 <strong>도깨비들!</strong> 👹</p>
+                        <p>도깨비들이 놀부의 재산을 모두 빼앗아 갔어요!</p>
+                        <p>결국 놀부는 착한 동생 흥부에게 용서를 빌고, 흥부는 형을 따뜻하게 맞아주었어요.</p>
+                        <p class="story-moral">💡 <strong>교훈:</strong> 착한 마음으로 남을 도우면 복이 와요! 욕심을 부리면 화를 당해요!</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 오른쪽: 시각 그래프 -->
+            <div class="graph-panel">
+                <div class="graph-card">
+                    <h3>📊 재산 변화 그래프</h3>
+                    <p class="graph-desc">이야기 속에서 흥부와 놀부의 재산이 어떻게 변하는지 봐요!</p>
+                    <canvas id="wealthChart" width="400" height="300"></canvas>
+                </div>
+                <div class="graph-card">
+                    <h3>💖 마음씨 비교</h3>
+                    <p class="graph-desc">흥부와 놀부의 성격을 비교해 봐요!</p>
+                    <canvas id="kindnessChart" width="400" height="250"></canvas>
+                </div>
+                <div class="graph-card">
+                    <h3>🎁 박 속 내용물</h3>
+                    <p class="graph-desc">흥부 박과 놀부 박에서 나온 것을 비교해요!</p>
+                    <canvas id="gourdChart" width="400" height="250"></canvas>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== 퀴즈 챗봇 페이지 ===== -->
+    <section id="page-quiz" class="page">
+        <div class="story-hero story-hero-quiz">
+            <h1>🤖 이야기 챗봇 💬</h1>
+            <p>퀴즈를 풀거나, 궁금한 것을 질문해 봐요!</p>
+        </div>
+        <div class="container">
+            <!-- 모드 선택 탭 -->
+            <div class="mode-tabs">
+                <button class="mode-tab active" id="mode-quiz" onclick="switchMode('quiz')">📝 퀴즈 모드</button>
+                <button class="mode-tab" id="mode-ask" onclick="switchMode('ask')">💬 자유 질문 모드</button>
+            </div>
+            <div class="chat-container">
+                <div class="chat-sidebar">
+                    <h3>📋 이야기 선택</h3>
+                    <button class="topic-btn active" onclick="selectTopic('rabbit')" id="topic-rabbit">🐢 토끼와 거북이</button>
+                    <button class="topic-btn" onclick="selectTopic('heungbu')" id="topic-heungbu">🐦 흥부와 놀부</button>
+                    <div class="score-board" id="score-board">
+                        <h3>🏆 내 점수</h3>
+                        <div class="score-display">
+                            <div class="score-num" id="score-display">0</div>
+                            <div class="score-label">점</div>
+                        </div>
+                        <div class="score-detail">
+                            <span>✅ 맞은 문제: <strong id="correct-count">0</strong></span>
+                            <span>❌ 틀린 문제: <strong id="wrong-count">0</strong></span>
+                        </div>
+                        <button class="reset-btn" onclick="resetQuiz()">🔄 다시 시작</button>
+                    </div>
+                    <div class="ask-tips" id="ask-tips" style="display:none;">
+                        <h3>💡 질문 예시</h3>
+                        <div class="tip-item" onclick="fillQuestion('이 이야기의 교훈이 뭐야?')">이 이야기의 교훈이 뭐야?</div>
+                        <div class="tip-item" onclick="fillQuestion('주인공은 누구야?')">주인공은 누구야?</div>
+                        <div class="tip-item" onclick="fillQuestion('결말이 어떻게 돼?')">결말이 어떻게 돼?</div>
+                        <div class="tip-item" onclick="fillQuestion('왜 거북이가 이겼어?')">왜 거북이가 이겼어?</div>
+                        <div class="tip-item" onclick="fillQuestion('흥부는 어떤 사람이야?')">흥부는 어떤 사람이야?</div>
+                        <div class="tip-item" onclick="fillQuestion('놀부는 왜 벌을 받았어?')">놀부는 왜 벌을 받았어?</div>
+                    </div>
+                </div>
+                <div class="chat-main">
+                    <div class="chat-messages" id="chat-messages">
+                        <!-- 메시지가 여기에 추가됩니다 -->
+                    </div>
+                    <div class="chat-input-area">
+                        <div class="chat-options" id="chat-options">
+                            <!-- 퀴즈 모드: 선택지가 여기에 표시됩니다 -->
+                        </div>
+                        <div class="chat-text-input" id="chat-text-input" style="display:none;">
+                            <input type="text" id="user-question" placeholder="궁금한 것을 물어보세요! 예: 토끼는 왜 졌어?" maxlength="100" onkeydown="if(event.key==='Enter') sendFreeQuestion()">
+                            <button class="send-btn" onclick="sendFreeQuestion()" id="send-btn">
+                                <span>보내기</span> ✈️
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== 푸터 ===== -->
+    <footer>
+        <p>📚 이야기 나라 | 초등학생을 위한 재미있는 옛날이야기 🌟</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

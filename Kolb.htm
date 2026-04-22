@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<title>콜브 학습스타일 측정</title>
+<style>
+body { font-family: Arial; padding:20px; }
+.question { margin-bottom:15px; }
+.result { margin-top:20px; font-weight:bold; font-size:18px; }
+</style>
+</head>
+<body>
+<h2>콜브 학습스타일 간단 측정</h2>
+<p>각 문항에서 가장 가까운 것을 선택하세요.</p>
+
+<form id="quiz">
+<div class="question">
+1. 새로운 것을 배울 때<br>
+<input type="radio" name="q1" value="CE"> 느낌을 중시한다<br>
+<input type="radio" name="q1" value="RO"> 관찰하고 생각한다<br>
+<input type="radio" name="q1" value="AC"> 이론을 먼저 이해한다<br>
+<input type="radio" name="q1" value="AE"> 직접 해본다
+</div>
+
+<div class="question">
+2. 문제를 만났을 때<br>
+<input type="radio" name="q2" value="CE"> 경험을 떠올린다<br>
+<input type="radio" name="q2" value="RO"> 다양한 관점을 본다<br>
+<input type="radio" name="q2" value="AC"> 논리적으로 분석한다<br>
+<input type="radio" name="q2" value="AE"> 바로 시도한다
+</div>
+
+<div class="question">
+3. 학습할 때 선호<br>
+<input type="radio" name="q3" value="CE"> 감정과 연결
+<input type="radio" name="q3" value="RO"> 관찰
+<input type="radio" name="q3" value="AC"> 개념 정리
+<input type="radio" name="q3" value="AE"> 실습
+</div>
+
+<button type="button" onclick="calculate()">결과 보기</button>
+</form>
+
+<div class="result" id="result"></div>
+
+<script>
+function calculate() {
+ let scores = {CE:0, RO:0, AC:0, AE:0};
+
+ let form = document.forms['quiz'];
+ for (let i=1; i<=3; i++) {
+   let q = form['q'+i];
+   for (let opt of q) {
+     if (opt.checked) scores[opt.value]++;
+   }
+ }
+
+ let type = "";
+
+ if (scores.AC > scores.CE && scores.AE > scores.RO) type = "수렴형 (Converger)";
+ else if (scores.CE > scores.AC && scores.RO > scores.AE) type = "확산형 (Diverger)";
+ else if (scores.AC > scores.CE && scores.RO > scores.AE) type = "동화형 (Assimilator)";
+ else if (scores.CE > scores.AC && scores.AE > scores.RO) type = "조절형 (Accommodator)";
+ else type = "혼합형 (균형 잡힌 학습자)";
+
+ document.getElementById('result').innerText = 
+ "당신의 학습스타일: " + type + "\n" + JSON.stringify(scores);
+}
+</script>
+
+</body>
+</html>
